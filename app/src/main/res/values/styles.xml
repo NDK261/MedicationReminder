@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Nhắc Uống Thuốc</string>
+    <string name="brand_name">MedRemind</string>
+    <string name="welcome_description">Giúp bạn uống thuốc đúng giờ mỗi ngày</string>
+    <string name="notification_toggle">Chuông nhắc uống thuốc</string>
+    <string name="add_dose_time">+ Thêm giờ uống %1$s</string>
+    <style name="Theme.MedRemind" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:colorAccent">#006990</item>
+        <item name="android:windowBackground">#F5F7F9</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+</resources>
